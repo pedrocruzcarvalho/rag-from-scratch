@@ -323,7 +323,7 @@ python -m rag_from_scratch.chat --show-chunks
 
 The `example.md` path in `tests/test_documents.py` is only fake test metadata. It checks that chunk metadata preserves a source path; it is not a missing document.
 
-## Notes For Interviews
+## Project Scope
 
 This is intentionally not a full production RAG stack. It keeps the moving parts simple so you can explain them clearly.
 
@@ -334,4 +334,4 @@ Reasonable production upgrades:
 - Add reranking after vector search.
 - Add document upload and background indexing.
 - Add evaluation questions to measure retrieval quality.
-- Add LangSmith tracing to visualize each retrieve and answer step.
+- Add richer LangSmith dashboards or evaluation runs on top of the existing retrieve and answer traces.
